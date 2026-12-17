@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Our snaps 📸</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fredoka:wght@400;500;600&display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        hand: ['Caveat', 'cursive'],
+                        body: ['Fredoka', 'ui-rounded', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        blush: '#FFE4EC',
+                        berry: '#FF6B9A',
+                        milk: '#FFF8F3',
+                        cocoa: '#5A3A44',
+                        lilac: '#EADFFF',
+                        butter: '#FFEBAE',
+                        grape: '#B79CF2',
+                    },
+                    keyframes: {
+                        wiggle: { '0%,100%': { transform: 'rotate(-8deg)' }, '50%': { transform: 'rotate(8deg)' } },
+                    },
+                    animation: { wiggle: 'wiggle 1.6s ease-in-out infinite' },
+                },
+            },
+        };
+    </script>
+    <style>
+        @media (prefers-reduced-motion: reduce) {
+            .animate-wiggle {
+                animation: none;
+            }
+        }
+    </style>
+</head>
+
+<body class="min-h-screen bg-lilac font-body text-cocoa antialiased
+  bg-[radial-gradient(circle,#fff_2px,transparent_2.5px)] [background-size:28px_28px]">
+
+    <main class="mx-auto max-w-4xl px-4 pb-16 pt-8">
+
+        <a href="our_memories.html"
+            class="inline-block rounded-full bg-milk px-4 py-2 text-sm font-medium shadow-[0_3px_0_0_#B79CF2] transition hover:bg-blush focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-berry/30">
+            ← Back
+        </a>
+
+        <header class="relative mt-6 text-center">
+            <span class="animate-wiggle absolute -top-2 left-2 text-5xl sm:left-16" aria-hidden="true">📸</span>
+            <h1 class="font-hand text-6xl font-bold leading-none text-berry sm:text-7xl">Photo booth time!</h1>
+        </header>
+
+        <section class="mt-12 flex flex-col items-center justify-center gap-12 sm:flex-row sm:items-start">
+
+            <div class="w-64 -rotate-3 bg-white p-3 shadow-[0_10px_0_0_#B79CF2] transition hover:rotate-0">
+                <div class="relative">
+                    <img src="photos/serious.jpg" alt="Serious face"
+                        class="aspect-[4/3] w-full bg-blush object-cover" />
+                    <span class="absolute bottom-2 left-2 rounded-full bg-butter px-3 py-1 text-sm font-medium">Serious
+                        😐</span>
+                </div>
+                <div class="relative mt-3">
+                    <img src="photos/cute.jpg" alt="Cute face" class="aspect-[4/3] w-full bg-lilac object-cover" />
+                    <span class="absolute bottom-2 left-2 rounded-full bg-butter px-3 py-1 text-sm font-medium">Cute
+                        🥰</span>
+                </div>
+                <div class="relative mt-3">
+                    <img src="photos/silly.jpg" alt="Silly face" class="aspect-[4/3] w-full bg-butter object-cover" />
+                    <span class="absolute bottom-2 left-2 rounded-full bg-butter px-3 py-1 text-sm font-medium">Silly
+                        🤪</span>
+                </div>
+                <div class="relative mt-3">
+                    <img src="photos/kiss.jpg" alt="Kiss face" class="aspect-[4/3] w-full bg-blush object-cover" />
+                    <span class="absolute bottom-2 left-2 rounded-full bg-butter px-3 py-1 text-sm font-medium">Kiss
+                        😘</span>
+                </div>
+                <p class="mt-3 text-center font-hand text-2xl text-berry">strip no. 1 ♡</p>
+            </div>
+
+
+            <div class="w-64 rotate-3 bg-white p-3 shadow-[0_10px_0_0_#B79CF2] transition hover:rotate-0 sm:mt-10">
+                <div class="relative">
+                    <img src="photos/shock.jpg" alt="Surprised face"
+                        class="aspect-[4/3] w-full bg-lilac object-cover" />
+                    <span class="absolute bottom-2 left-2 rounded-full bg-blush px-3 py-1 text-sm font-medium">Shocked
+                        😱</span>
+                </div>
+                <div class="relative mt-3">
+                    <img src="photos/sight.jpg" alt="Laughing" class="aspect-[4/3] w-full bg-blush object-cover" />
+                    <span class="absolute bottom-2 left-2 rounded-full bg-blush px-3 py-1 text-sm font-medium">The sight
+                        😂</span>
+                </div>
+                <div class="relative mt-3">
+                    <img src="photos/super_snap.jpg" alt="Hugging" class="aspect-[4/3] w-full bg-butter object-cover" />
+                    <span class="absolute bottom-2 left-2 rounded-full bg-blush px-3 py-1 text-sm font-medium">Tea
+                        enjoyer 🧋</span>
+                </div>
+                <div class="relative mt-3">
+                    <img src="photos/final.jpg" alt="Final pose" class="aspect-[4/3] w-full bg-lilac object-cover" />
+                    <span class="absolute bottom-2 left-2 rounded-full bg-blush px-3 py-1 text-sm font-medium">Final
+                        moment 💞</span>
+                </div>
+                <p class="mt-3 text-center font-hand text-2xl text-berry">strip no. 2 ♡</p>
+            </div>
+
+        </section>
+
+        <section
+            class="mx-auto mt-16 max-w-md rounded-[2rem] border-4 border-dashed border-grape bg-milk p-6 shadow-[0_10px_0_0_#B79CF2]">
+            <ul class="mt-4 space-y-4">
+                <li>
+                    <div class="flex justify-between text-sm font-medium"><span>Cuteness</span><span>100%</span></div>
+                    <div class="mt-1 h-4 rounded-full bg-blush">
+                        <div class="h-4 w-full rounded-full bg-berry"></div>
+                    </div>
+                </li>
+                <li>
+                    <div class="flex justify-between text-sm font-medium"><span>Silly faces</span><span>99%</span></div>
+                    <div class="mt-1 h-4 rounded-full bg-blush">
+                        <div class="h-4 w-[99%] rounded-full bg-grape"></div>
+                    </div>
+                </li>
+                <li>
+                    <div class="flex justify-between text-sm font-medium"><span>Staying serious</span><span>2%</span>
+                    </div>
+                    <div class="mt-1 h-4 rounded-full bg-blush">
+                        <div class="h-4 w-[2%] rounded-full bg-butter"></div>
+                    </div>
+                </li>
+            </ul>
+        </section>
+        <div class="mt-12 flex justify-center">
+            <a href="question.html"
+                class="rounded-full bg-berry px-10 py-4 text-lg font-semibold text-white shadow-[0_6px_0_0_#d94a7a] transition hover:bg-[#ff5a8f] active:translate-y-1 active:shadow-[0_2px_0_0_#d94a7a] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-berry/40">
+                Next 💌
+            </a>
+        </div>
+    </main>
+</body>
+
+</html>

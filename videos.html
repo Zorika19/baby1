@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>I miss you 🌙</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fredoka:wght@400;500;600&display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        hand: ['Caveat', 'cursive'],
+                        body: ['Fredoka', 'ui-rounded', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        blush: '#FFE4EC',
+                        berry: '#FF6B9A',
+                        milk: '#FFF8F3',
+                        cocoa: '#5A3A44',
+                        lilac: '#EADFFF',
+                        butter: '#FFEBAE',
+                    },
+                    keyframes: {
+                        twinkle: { '0%,100%': { opacity: '1', transform: 'scale(1)' }, '50%': { opacity: '.3', transform: 'scale(.8)' } },
+                    },
+                    animation: { twinkle: 'twinkle 3s ease-in-out infinite' },
+                },
+            },
+        };
+    </script>
+    <style>
+        @media (prefers-reduced-motion: reduce) {
+            .animate-twinkle {
+                animation: none;
+            }
+        }
+    </style>
+</head>
+
+<body
+    class="min-h-screen bg-gradient-to-b from-[#3a2450] via-[#7a3f78] to-[#d4648f] bg-fixed font-body text-milk antialiased">
+    <!-- welcome card -->
+    <div id="welcome" role="dialog" aria-modal="true" aria-labelledby="welcome-title"
+        class="fixed inset-0 z-50 flex items-center justify-center bg-[#3a2450]/80 px-4 backdrop-blur-sm">
+        <div
+            class="w-full max-w-sm rounded-[2rem] border-4 border-dashed border-berry/70 bg-milk p-6 text-center text-cocoa shadow-[0_10px_0_0_#ffb8cf]">
+            <p class="text-5xl" aria-hidden="true">🎶</p>
+            <h2 id="welcome-title" class="mt-2 font-hand text-4xl font-bold text-berry">A song is waiting for you</h2>
+            <p class="mt-3">I've chosen a song that I think perfectly describes the relationship between the two of us,
+                my love.
+                Whenever you want, you can press the Pause Song button below to stop the music. Please pause it first
+                before starting to watch the video, okay, my little girl?</p>
+            <div class="mt-6 flex flex-col gap-3">
+                <button id="start" type="button"
+                    class="rounded-full bg-berry px-6 py-3 text-lg font-semibold text-white shadow-[0_5px_0_0_#d94a7a] transition hover:bg-[#ff5a8f] active:translate-y-1 active:shadow-[0_1px_0_0_#d94a7a] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-berry/40">
+                    Open our song 💖
+                </button>
+                <button id="skip" type="button"
+                    class="rounded-full bg-lilac px-6 py-2 text-sm font-medium shadow-[0_4px_0_0_#cdb9f5] transition active:translate-y-1 active:shadow-none focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-berry/30">
+                    Skip the song and watch the video
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- background song: put your file at music/song.mp3 -->
+    <audio id="song" src="music/အလွမ်းပြေအနမ်း __ Bunny Phyoe __ Lyrics.mp3" loop preload="auto"></audio>
+
+    <!-- stars -->
+    <div class="pointer-events-none fixed inset-0 overflow-hidden" aria-hidden="true">
+        <span class="animate-twinkle absolute left-[8%] top-[10%] text-2xl">✨</span>
+        <span class="animate-twinkle absolute right-[12%] top-[18%] text-xl [animation-delay:1s]">⭐</span>
+        <span class="animate-twinkle absolute left-[20%] top-[55%] text-xl [animation-delay:2s]">✨</span>
+        <span class="animate-twinkle absolute right-[8%] top-[70%] text-2xl [animation-delay:.5s]">✨</span>
+    </div>
+
+    <main class="relative mx-auto max-w-3xl px-4 pb-24 pt-8">
+
+        <a href="question.html"
+            class="inline-block rounded-full bg-milk px-4 py-2 text-sm font-medium text-cocoa shadow-[0_3px_0_0_#ffb8cf] transition hover:bg-blush focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-berry/40">
+            ← back
+        </a>
+
+        <header class="mt-6 text-center">
+            <p class="text-4xl" aria-hidden="true">🌙</p>
+            <h1 class="mt-2 font-hand text-6xl font-bold leading-none text-butter sm:text-7xl">I miss you…</h1>
+            <p class="mx-auto mt-4 max-w-md text-lg text-lilac">I've saved the most important moments we've shared together.
+                Whenever you're ready, you can watch these videos and relive our beautiful memories, my little girl.</p>
+        </header>
+
+        <section class="mt-12 space-y-12">
+
+            <figure
+                class="mx-auto w-full max-w-sm -rotate-1 rounded-[2rem] border-4 border-dashed border-berry/70 bg-milk p-4 text-cocoa shadow-[0_10px_0_0_#ffb8cf]">
+                <video src="videos/edit1.mp4" controls playsinline preload="metadata"
+                    class="aspect-[1080/1422] w-full rounded-2xl bg-cocoa object-contain"></video>
+                <figcaption class="mt-3 text-center font-hand text-3xl">Our memories 💞</figcaption>
+            </figure>
+
+            <figure
+                class="mx-auto w-full max-w-sm rotate-1 rounded-[2rem] border-4 border-dashed border-berry/70 bg-milk p-4 text-cocoa shadow-[0_10px_0_0_#ffb8cf]">
+                <video src="videos/edit2.mp4" controls playsinline preload="metadata"
+                    class="aspect-[1080/1422] w-full rounded-2xl bg-cocoa object-contain"></video>
+                <figcaption class="mt-3 text-center font-hand text-3xl">Happy Birthday! Baby 🎂</figcaption>
+            </figure>
+
+            <figure
+                class="mx-auto w-full max-w-sm rotate-1 rounded-[2rem] border-4 border-dashed border-berry/70 bg-milk p-4 text-cocoa shadow-[0_10px_0_0_#ffb8cf]">
+                <video src="videos/edit3.mp4" controls playsinline preload="metadata"
+                    class="aspect-[1080/1422] w-full rounded-2xl bg-cocoa object-contain"></video>
+                <figcaption class="mt-3 text-center font-hand text-3xl">The best for me 💗</figcaption>
+            </figure>
+
+        </section>
+
+        <div class="mt-12 flex justify-center">
+            <a href="final.html"
+                class="rounded-full bg-berry px-10 py-4 text-lg font-semibold text-white shadow-[0_6px_0_0_#d94a7a] transition hover:bg-[#ff5a8f] active:translate-y-1 active:shadow-[0_2px_0_0_#d94a7a] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-butter/60">
+                Next 💌
+            </a>
+        </div>
+
+        <section class="mx-auto mt-16 max-w-xl text-center">
+            <p class="font-hand text-4xl text-butter">No matter how far, you're always close to my heart.</p>
+            <p class="mt-4 font-hand text-3xl text-blush">forever yours ♡</p>
+        </section>
+
+
+    </main>
+
+    <!-- music button -->
+    <button id="music" type="button"
+        class="fixed bottom-4 right-4 rounded-full bg-berry px-5 py-3 text-sm font-semibold text-white shadow-[0_5px_0_0_#d94a7a] transition active:translate-y-1 active:shadow-[0_1px_0_0_#d94a7a] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-butter/60">
+        🎵 Play our song
+    </button>
+
+    <script>
+        (() => {
+            const song = document.getElementById('song');
+            const btn = document.getElementById('music');
+            const welcome = document.getElementById('welcome');
+            const label = () => { btn.textContent = song.paused ? '🎵 Play our song' : '🔊 Pause song'; };
+
+            song.volume = 0.6;
+            song.addEventListener('play', label);
+            song.addEventListener('pause', label);
+
+            // welcome card buttons
+            document.getElementById('start').addEventListener('click', () => {
+                song.play();
+                welcome.classList.add('hidden');
+            });
+            document.getElementById('skip').addEventListener('click', () => {
+                welcome.classList.add('hidden');
+            });
+
+            // corner music button
+            btn.addEventListener('click', () => { song.paused ? song.play() : song.pause(); });
+
+            // pause the song while a video is playing so the sounds don't mix
+            document.querySelectorAll('video').forEach(v => {
+                v.addEventListener('play', () => song.pause());
+            });
+        })();
+    </script>
+</body>
+
+</html>

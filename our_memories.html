@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Our memories 💌</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fredoka:wght@400;500;600&display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        hand: ['Caveat', 'cursive'],
+                        body: ['Fredoka', 'ui-rounded', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        blush: '#FFE4EC',
+                        berry: '#FF6B9A',
+                        milk: '#FFF8F3',
+                        cocoa: '#5A3A44',
+                        lilac: '#EADFFF',
+                        butter: '#FFEBAE',
+                        peach: '#FFE9D6',
+                    },
+                    keyframes: {
+                        glow: { '0%,100%': { opacity: '1' }, '50%': { opacity: '.55' } },
+                    },
+                    animation: { glow: 'glow 3s ease-in-out infinite' },
+                },
+            },
+        };
+    </script>
+    <style>
+        @media (prefers-reduced-motion: reduce) {
+            .animate-glow {
+                animation: none;
+            }
+        }
+    </style>
+</head>
+
+<body
+    class="min-h-screen bg-peach font-body text-cocoa antialiased
+  bg-[radial-gradient(circle_at_10%_0%,#fff_0,transparent_35%),radial-gradient(circle_at_90%_100%,#FFE4EC_0,transparent_45%)]">
+
+    <div class="flex justify-between overflow-hidden px-3 pt-2" aria-hidden="true">
+        <span class="animate-glow h-3 w-3 rounded-full bg-butter shadow-[0_0_14px_6px_rgba(255,235,174,.8)]"></span>
+        <span
+            class="animate-glow mt-2 h-3 w-3 rounded-full bg-blush shadow-[0_0_14px_6px_rgba(255,107,154,.35)] [animation-delay:.5s]"></span>
+        <span
+            class="animate-glow h-3 w-3 rounded-full bg-butter shadow-[0_0_14px_6px_rgba(255,235,174,.8)] [animation-delay:1s]"></span>
+        <span
+            class="animate-glow mt-2 h-3 w-3 rounded-full bg-lilac shadow-[0_0_14px_6px_rgba(234,223,255,.9)] [animation-delay:1.5s]"></span>
+        <span
+            class="animate-glow h-3 w-3 rounded-full bg-butter shadow-[0_0_14px_6px_rgba(255,235,174,.8)] [animation-delay:2s]"></span>
+        <span
+            class="animate-glow mt-2 h-3 w-3 rounded-full bg-blush shadow-[0_0_14px_6px_rgba(255,107,154,.35)] [animation-delay:2.5s]"></span>
+        <span
+            class="animate-glow h-3 w-3 rounded-full bg-butter shadow-[0_0_14px_6px_rgba(255,235,174,.8)] [animation-delay:.8s]"></span>
+        <span
+            class="animate-glow mt-2 h-3 w-3 rounded-full bg-lilac shadow-[0_0_14px_6px_rgba(234,223,255,.9)] [animation-delay:1.8s]"></span>
+        <span
+            class="animate-glow hidden h-3 w-3 rounded-full bg-butter shadow-[0_0_14px_6px_rgba(255,235,174,.8)] sm:block"></span>
+        <span
+            class="animate-glow mt-2 hidden h-3 w-3 rounded-full bg-blush shadow-[0_0_14px_6px_rgba(255,107,154,.35)] sm:block [animation-delay:1.2s]"></span>
+        <span
+            class="animate-glow hidden h-3 w-3 rounded-full bg-butter shadow-[0_0_14px_6px_rgba(255,235,174,.8)] sm:block [animation-delay:2.2s]"></span>
+    </div>
+
+    <main class="mx-auto max-w-4xl px-4 pb-16 pt-8">
+
+        <a href="index.html"
+            class="inline-block rounded-full bg-milk px-4 py-2 text-sm font-medium shadow-[0_3px_0_0_#ffb8cf] transition hover:bg-blush focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-berry/30">
+            ← Back
+        </a>
+
+        <header class="mt-6 text-center">
+            <h1 class="font-hand text-6xl font-bold leading-none text-berry sm:text-7xl">Our little memories</h1>
+            <p class="mx-auto mt-4 max-w-md text-lg">These are some of the most precious moments we've shared together.
+                Each photo tells a story of our love, laughter, and the beautiful journey we've embarked on.
+            </p>
+        </header>
+
+        <section class="mt-12 grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+
+            <figure class="relative -rotate-3 bg-white p-3 pb-5 shadow-[0_10px_0_0_#ffd9c2] transition hover:rotate-0">
+                <span class="absolute -top-3 left-1/2 h-6 w-20 -translate-x-1/2 rotate-2 bg-butter/80"
+                    aria-hidden="true"></span>
+                <img src="photos/1st.jpg" alt="Our first date" class="aspect-square w-full bg-blush object-cover" />
+                <figcaption class="mt-3 text-center font-hand text-3xl text-cocoa">Our first date 🧋</figcaption>
+            </figure>
+
+            <figure
+                class="relative rotate-2 bg-white p-3 pb-5 shadow-[0_10px_0_0_#ffd9c2] transition hover:rotate-0 lg:mt-8">
+                <span class="absolute -top-3 left-1/2 h-6 w-20 -translate-x-1/2 -rotate-3 bg-blush/90"
+                    aria-hidden="true"></span>
+                <img src="photos/smile.jpg" alt="Your beautiful smile"
+                    class="aspect-square w-full bg-lilac object-cover" />
+                <figcaption class="mt-3 text-center font-hand text-3xl text-cocoa">That smile 🥹</figcaption>
+            </figure>
+
+            <figure class="relative -rotate-2 bg-white p-3 pb-5 shadow-[0_10px_0_0_#ffd9c2] transition hover:rotate-0">
+                <span class="absolute -top-3 left-1/2 h-6 w-20 -translate-x-1/2 rotate-3 bg-lilac/90"
+                    aria-hidden="true"></span>
+                <img src="photos/hangout.jpg" alt="Our favourite trip"
+                    class="aspect-square w-full bg-butter object-cover" />
+                <figcaption class="mt-3 text-center font-hand text-3xl text-cocoa">Our best hangout 🫶</figcaption>
+            </figure>
+
+            <figure class="relative rotate-3 bg-white p-3 pb-5 shadow-[0_10px_0_0_#ffd9c2] transition hover:rotate-0">
+                <span class="absolute -top-3 left-1/2 h-6 w-20 -translate-x-1/2 -rotate-2 bg-butter/80"
+                    aria-hidden="true"></span>
+                <img src="photos/night.jpg" alt="Cozy night together"
+                    class="aspect-square w-full bg-blush object-cover" />
+                <figcaption class="mt-3 text-center font-hand text-3xl text-cocoa">Cozy time 🍿</figcaption>
+            </figure>
+
+            <figure
+                class="relative -rotate-1 bg-white p-3 pb-5 shadow-[0_10px_0_0_#ffd9c2] transition hover:rotate-0 lg:mt-8">
+                <span class="absolute -top-3 left-1/2 h-6 w-20 -translate-x-1/2 rotate-1 bg-blush/90"
+                    aria-hidden="true"></span>
+                <img src="photos/snap.jpg" alt="Us being silly" class="aspect-square w-full bg-lilac object-cover" />
+                <figcaption class="mt-3 text-center font-hand text-3xl text-cocoa">Being silly 😂</figcaption>
+            </figure>
+
+            <figure class="relative rotate-2 bg-white p-3 pb-5 shadow-[0_10px_0_0_#ffd9c2] transition hover:rotate-0">
+                <span class="absolute -top-3 left-1/2 h-6 w-20 -translate-x-1/2 -rotate-2 bg-lilac/90"
+                    aria-hidden="true"></span>
+                <img src="photos/together.jpg" alt="Us together" class="aspect-square w-full bg-butter object-cover" />
+                <figcaption class="mt-3 text-center font-hand text-3xl text-cocoa">Just us 💞</figcaption>
+            </figure>
+
+        </section>
+
+        <section
+            class="mx-auto mt-16 max-w-xl rounded-[2rem] border-4 border-dashed border-berry/60 bg-milk p-8 text-center shadow-[0_10px_0_0_#ffb8cf]">
+            <h2 class="font-hand text-4xl font-bold text-berry">A tiny note for you</h2>
+            <p class="mt-4 text-lg leading-relaxed">
+                Thank you for every little smile, every warm embrace, and every happy moment you've given me.
+                I can't wait to create even more beautiful memories with you, my love. 🤍
+            </p>
+            <p class="mt-6 font-hand text-3xl text-berry">forever yours ♡</p>
+        </section>
+        <div class="mt-12 flex justify-center">
+            <a href="snap.html"
+                class="rounded-full bg-berry px-10 py-4 text-lg font-semibold text-white shadow-[0_6px_0_0_#d94a7a] transition hover:bg-[#ff5a8f] active:translate-y-1 active:shadow-[0_2px_0_0_#d94a7a] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-berry/40">
+                Next 💌
+            </a>
+        </div>
+    </main>
+</body>
+
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Golden hour, missing you 🌅</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            hand: ['Caveat', 'cursive'],
+            body: ['Fredoka', 'ui-rounded', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            deep: '#2B1D3A',
+            card: '#3A2548',
+            sun: '#E8A25C',
+            coral: '#E6805F',
+            petal: '#E39AB0',
+            cream: '#F6E7D4',
+          },
+          keyframes: {
+            glow: { '0%,100%': { transform: 'translateX(-50%) scale(1)', opacity: '.8' }, '50%': { transform: 'translateX(-50%) scale(1.06)', opacity: '.6' } },
+          },
+          animation: { glow: 'glow 6s ease-in-out infinite' },
+        },
+      },
+    };
+  </script>
+  <style>
+    @media (prefers-reduced-motion: reduce) { .animate-glow { animation: none; } }
+  </style>
+</head>
+
+<body class="min-h-screen bg-gradient-to-b from-[#241a35] via-[#6a3a65] to-[#b5593f] bg-fixed font-body text-cream antialiased">
+
+  <div class="animate-glow pointer-events-none fixed -bottom-44 left-1/2 h-96 w-96 rounded-full bg-sun/70 blur-3xl" aria-hidden="true"></div>
+  <div class="pointer-events-none fixed -bottom-32 left-1/2 h-56 w-56 -translate-x-1/2 rounded-full bg-[#f2c27a]/60 blur-xl" aria-hidden="true"></div>
+
+  <main class="relative mx-auto max-w-md px-4 pb-20 pt-8">
+
+    <a href="videos/1214.mp4"
+      class="inline-block rounded-full bg-cream/10 px-4 py-2 text-sm font-medium text-cream ring-1 ring-cream/30 transition hover:bg-cream/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sun">
+      ← Back
+    </a>
+
+    <header class="mt-8 text-center">
+      <p class="text-4xl" aria-hidden="true">🎉 🎂 🎉</p>
+      <h1 class="mt-3 font-hand text-6xl font-bold leading-none text-sun sm:text-7xl">Wishing for you</h1>
+      <p class="mt-4 text-lg text-cream/90">I hope you have a wonderful birthday, my little one! 🎉🎈🎂🎈🎉</p>
+    </header>
+
+    <figure class="relative mt-10 rounded-[2rem] border-4 border-dashed border-sun/50 bg-card p-4 shadow-[0_0_50px_rgba(232,162,92,.25)]">
+      <span class="absolute -left-4 -top-5 select-none text-5xl" aria-hidden="true">🎈</span>
+      <span class="absolute -right-3 -top-5 select-none text-5xl" aria-hidden="true">🎈</span>
+
+      <video src="videos/1214(1).mp4" controls playsinline preload="metadata"
+        class="aspect-[1080/1422] w-full rounded-2xl bg-deep object-contain"></video>
+      <figcaption class="mt-3 text-center font-hand text-3xl text-cream">That is my surprise for you! 🤍</figcaption>
+    </figure>
+
+    <section class="mt-12 rounded-[2rem] bg-card/90 p-6 text-center ring-1 ring-cream/15">
+      <p class="font-hand text-4xl text-sun">The time is running out all the time but my love for you never fades.</p>
+      <p class="mt-2 font-hand text-3xl text-petal">See you soon, my Baby 🥰</p>
+      <a href="index.html"
+        class="mt-6 inline-block rounded-full bg-coral px-8 py-3 text-lg font-semibold text-deep shadow-[0_6px_0_0_#a8523a] transition hover:bg-[#f08f6f] active:translate-y-1 active:shadow-[0_2px_0_0_#a8523a] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-sun/50">
+        Watch again 🔁
+      </a>
+    </section>
+
+  </main>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>A little something for you 💌</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fredoka:wght@400;500;600&display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        hand: ['Caveat', 'cursive'],
+                        body: ['Fredoka', 'ui-rounded', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        blush: '#FFE4EC',
+                        berry: '#FF6B9A',
+                        milk: '#FFF8F3',
+                        cocoa: '#5A3A44',
+                        lilac: '#EADFFF',
+                        butter: '#FFEBAE',
+                    },
+                    keyframes: {
+                        bob: { '0%,100%': { transform: 'translateY(0) rotate(-4deg)' }, '50%': { transform: 'translateY(-8px) rotate(4deg)' } },
+                    },
+                    animation: { bob: 'bob 3s ease-in-out infinite' },
+                },
+            },
+        };
+    </script>
+    <style>
+        @media (prefers-reduced-motion: reduce) {
+            .animate-bob {
+                animation: none;
+            }
+        }
+    </style>
+</head>
+
+<body
+    class="min-h-screen bg-blush font-body text-cocoa antialiased
+  bg-[radial-gradient(circle_at_20%_10%,#fff_0,transparent_35%),radial-gradient(circle_at_85%_90%,#EADFFF_0,transparent_40%)]">
+
+    <main class="mx-auto flex min-h-screen max-w-xl items-center px-4 py-10">
+        <form action="mailto:YOUR_EMAIL@example.com" method="post" enctype="text/plain"
+            class="relative w-full rounded-[2.5rem] border-4 border-dashed border-berry/60 bg-milk p-6 shadow-[0_12px_0_0_#ffb8cf] sm:p-10">
+
+            <span class="animate-bob absolute -top-7 right-8 select-none text-5xl" aria-hidden="true">💗</span>
+
+            <header class="mb-8">
+                <h1 class="font-hand text-5xl font-bold leading-none text-berry sm:text-6xl">Hey, Baby.</h1>
+                <p class="mt-3 text-lg">Happy Birthday, my little girl! 🎉🎈🎂</p>
+            </header>
+
+            <div class="space-y-7">
+
+                <label class="flex cursor-pointer items-start gap-3 rounded-2xl bg-lilac/60 p-4">
+                    <span>To my beloved girl, ❤️❤️
+
+                        Happy Birthday, my little girl! I hope you have a wonderful and joyful birthday. Starting from
+                        your 19th birthday today, may your life be filled with happiness and beautiful moments.
+                        I promise that I will always stay by your side and be someone you can rely on, doing my best to
+                        make you happy. Just as you are my partner who completes my life, I will also do my best to be
+                        your source of strength and support.
+                        I hope you will always be a thoughtful and caring daughter to your parents and continue to be
+                        someone your family can depend on as the eldest child.
+                        I also hope you will become more understanding, patient, and willing to compromise with me. As
+                        for me, I have already decided to spend the rest of my life with you, so I hope you will trust
+                        me even more as time goes by.
+                        I love you so much, my little girl. Once again, happy birthday, my love! 😘❤️❤️</span>
+                </label>
+
+                <a href="our_memories.html"
+                    class="block w-full rounded-full bg-berry px-6 py-4 text-center text-lg font-semibold text-white shadow-[0_6px_0_0_#d94a7a] transition hover:bg-[#ff5a8f] active:translate-y-1 active:shadow-[0_2px_0_0_#d94a7a] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-berry/40">
+                    View Our Memories 💌
+                </a>
+            </div>
+
+            <p class="mt-8 text-center font-hand text-3xl text-berry">made just for you ♡</p>
+        </form>
+    </main>
+
+</body>
+
+</html>

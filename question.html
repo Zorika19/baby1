@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>One last question 💍</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fredoka:wght@400;500;600&display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        hand: ['Caveat', 'cursive'],
+                        body: ['Fredoka', 'ui-rounded', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        blush: '#FFE4EC',
+                        berry: '#FF6B9A',
+                        milk: '#FFF8F3',
+                        cocoa: '#5A3A44',
+                        lilac: '#EADFFF',
+                        butter: '#FFEBAE',
+                    },
+                    keyframes: {
+                        bob: { '0%,100%': { transform: 'translateY(0) rotate(-4deg)' }, '50%': { transform: 'translateY(-8px) rotate(4deg)' } },
+                    },
+                    animation: { bob: 'bob 3s ease-in-out infinite' },
+                },
+            },
+        };
+    </script>
+    <style>
+        @media (prefers-reduced-motion: reduce) {
+            .animate-bob {
+                animation: none;
+            }
+        }
+    </style>
+</head>
+<script>
+    const no = document.getElementById('no');
+    const yes = document.getElementById('yes');
+    const msg = document.getElementById('msg');
+
+    // how small the No button gets after each press
+    const sizes = [0.85, 0.7, 0.55, 0.4, 0.25];
+    const lines = [
+        'Are you sure? 🥺',
+        'Think again… 😢',
+        'Pretty please? 🥹',
+        'Last chance… 💔',
+        'It is getting really tiny… 😭',
+        'Okay, only Yes is left 💖'
+    ];
+    let presses = 0;
+
+    no.addEventListener('click', () => {
+        presses++;
+        msg.textContent = lines[Math.min(presses - 1, lines.length - 1)];
+        yes.style.scale = 1 + Math.min(presses, 6) * 0.05; // Yes grows a little each time
+
+        if (presses > sizes.length) {
+            no.style.display = 'none';   // No disappears
+        } else {
+            no.style.scale = sizes[presses - 1];
+        }
+    });
+</script>
+
+<body
+    class="min-h-screen bg-blush font-body text-cocoa antialiased
+  bg-[radial-gradient(circle_at_20%_10%,#fff_0,transparent_35%),radial-gradient(circle_at_85%_90%,#EADFFF_0,transparent_40%)]">
+
+    <main class="mx-auto flex min-h-screen max-w-xl flex-col justify-center px-4 py-10">
+
+        <a href="snap.html"
+            class="mb-6 inline-block self-start rounded-full bg-milk px-4 py-2 text-sm font-medium shadow-[0_3px_0_0_#ffb8cf] transition hover:bg-blush focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-berry/30">
+            ← Back
+        </a>
+
+        <form action="mailto:YOUR_EMAIL@example.com" method="post" enctype="text/plain"
+            class="group relative rounded-[2.5rem] border-4 border-dashed border-berry/60 bg-milk p-6 text-center shadow-[0_12px_0_0_#ffb8cf] sm:p-10">
+
+            <span class="animate-bob absolute -top-7 right-8 select-none text-5xl" aria-hidden="true">💍</span>
+
+            <h1 class="font-hand text-5xl font-bold leading-none text-berry sm:text-6xl">One last question…</h1>
+            <p class="mt-4 text-lg">I saved the most important one for the end.</p>
+
+
+            <p class="mt-8 font-hand text-4xl font-bold">Will you be mine forever? 🥺</p>
+
+            <span class="mb-2 block font-medium">
+                Anything you want to tell me? do you love me? do you want to marry me? do you want to be my forever
+                partner? do you want to be my wife? do you want to be my girlfriend? do you want to be my baby? do you
+                want to be my everything? do you want to be my soulmate? do you want to be my love? do you want to be my
+                life? do you want to be my world? do you want to be my heart? do you want to be my soul? do you want to
+                be my happiness? do you want to be my joy? do you want to be my sunshine? do you want to be my
+                moonlight? do you want to be my starlight? do you want to be my everything forever? ❤️
+            </span>
+
+            <div class="mt-8 flex items-center justify-center gap-4">
+                <button type="submit" id="yes" name="answer" value="YES" formaction="videos.html" formmethod="get"
+                    formenctype="application/x-www-form-urlencoded"
+                    class="w-36 rounded-full bg-berry py-4 text-xl font-semibold text-white shadow-[0_6px_0_0_#d94a7a] transition-[scale,transform,background-color] duration-300 hover:bg-[#ff5a8f] active:translate-y-1 active:shadow-[0_2px_0_0_#d94a7a] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-berry/40">
+                    Yes 💖
+                </button>
+                <button type="button" id="no"
+                    class="w-28 rounded-full bg-lilac py-3 text-lg font-semibold shadow-[0_5px_0_0_#cdb9f5] transition-[scale,transform] duration-300 active:translate-y-1 active:shadow-[0_2px_0_0_#cdb9f5] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-berry/30">
+                    No 🙈
+                </button>
+            </div>
+
+            <p id="msg" class="mt-5 min-h-7 font-medium text-berry" aria-live="polite"></p>
+
+            <p class="mt-8 font-hand text-3xl text-berry">I love you ♡</p>
+        </form>
+    </main>
+
+    <script>
+        (() => {
+            const no = document.getElementById('no');
+            const yes = document.getElementById('yes');
+            const msg = document.getElementById('msg');
+
+            // how small the No button gets after each press
+            const sizes = [0.85, 0.7, 0.55, 0.4, 0.25];
+            const lines = [
+                'You sure🥺',
+                'Think again... 😢',
+                'Baby why?... 🥹',
+                'Last chance... 💔',
+                'Very small... 😭',
+                'Now just (Yes) left 💖'
+            ];
+            let presses = 0;
+
+            no.addEventListener('click', () => {
+                presses++;
+                msg.textContent = lines[Math.min(presses - 1, lines.length - 1)];
+                yes.style.scale = 1 + Math.min(presses, 6) * 0.05;
+
+                if (presses > sizes.length) {
+                    no.style.display = 'none';
+                } else {
+                    no.style.scale = sizes[presses - 1];
+                }
+            });
+        })();
+    </script>
+</body>
+
+</html>
